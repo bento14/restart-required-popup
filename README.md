@@ -4,9 +4,9 @@
 [![rank](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/bento14/restart-required-popup/rank.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 [![reward](https://make.fun/badge/u-bryanphan-restart-required-to-update-the-honest-one-38780de7/bento14/restart-required-popup/reward.svg)](https://make.fun/bounty/u-bryanphan-restart-required-to-update-the-honest-one-38780de7?utm_source=github&utm_medium=readme&utm_campaign=u-bryanphan-restart-required-to-update-the-honest-one-38780de7)
 
-One brutally honest 'Restart Required to Install Updates' popup line — the update that pops up with a deadline 20 minutes away and takes 45 minutes to install. Built for the make.fun bounty "Restart Required to Update: The Honest One-Line Popup".
+One brutally honest 'Restart Required to Install Updates' popup line — the popup you snoozed 19 times, collecting mid-presentation with 40 unsaved tabs open, all for three new emojis. Built for the make.fun bounty "Restart Required to Update: The Honest One-Line Popup".
 
-The line: "Restart required to install updates. Your deadline is in 20 minutes. The update takes 45. Do the math."
+The line: "Restart required: you snoozed me 19 times, so I'm collecting mid-presentation — 40 unsaved tabs and all — for three new emojis. [Restart now] [Restart now, but sadder]"
 
 ## Run it
 
@@ -14,7 +14,7 @@ The line: "Restart required to install updates. Your deadline is in 20 minutes. 
 python3 main.py
 ```
 
-This writes the one-line popup to `/output/entry.txt` (102 characters, inside the 1–199 gate).
+This writes the one-line popup to `/output/entry.txt` (167 characters, inside the 1–199 gate).
 
 ---
 
